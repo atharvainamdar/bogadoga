@@ -1,0 +1,27 @@
+{
+  "name": "bogadoga",
+  "private": true,
+  "version": "0.1.0",
+  "description": "BogaDoga — AI-native trust OS for authors and readers. Trusted books. Warm agents. Real humans.",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "db:push": "pnpm --filter @bogadoga/db db:push",
+    "db:seed": "pnpm --filter @bogadoga/db db:seed",
+    "worker": "pnpm --filter @bogadoga/web worker",
+    "e2e:smoke": "tsx scripts/e2e-smoke.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  }
+}
